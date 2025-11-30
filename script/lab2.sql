@@ -99,7 +99,7 @@ from products p
 where oi.product_id = p.p_id;
 
 
--- заполняем total = amount * price -- без where ( задание учебное) - нужно выбрать опцию EXECUTE
+-- заполняем total = amount * price
 UPDATE orders.order_items
 SET total = (amount * price)
 where total is distinct from (amount * price);
